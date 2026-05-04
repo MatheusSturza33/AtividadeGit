@@ -25,3 +25,11 @@ git merge revisao -m "Mesclando com a branch revisao“
 git commit -am "corrindo problema de merge"
 
 git log --oneline
+
+git log --graph --oneline --all 
+
+git checkout master
+
+git add .
+
+git commit -am "prints dos logs"
