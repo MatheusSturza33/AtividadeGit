@@ -1,0 +1,27 @@
+git init
+
+git remote add origin https://github.com/MatheusSturza33/AtividadeGit.git
+
+git add .
+
+git commit -am "Criando os arquivos introdução, desenvolvimento e conclusão"
+
+git branch desenvolvimento
+
+git branch revisão
+
+git checkout desenvolvimento
+
+git commit -am "adicionando linhas nos arquivos de texto"
+
+git checkout revisao
+
+git commit -am "modificando o conteúdo dos arquivos introdução e deselvolvimento"
+
+git checkout desenvolvimento
+
+git merge revisao -m "Mesclando com a branch revisao“
+
+git commit -am "corrindo problema de merge"
+
+git log --oneline
